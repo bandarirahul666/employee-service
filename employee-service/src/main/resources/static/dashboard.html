@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <h1>Welcome to Dashboard</h1>
+
+    <div class="form-container">
+        <input type="text" id="name" placeholder="Employee name">
+        <input type="email" id="email" placeholder="Email">
+        <input type="text" id="department" placeholder="Department">
+        <input type="number" id="salary" placeholder="Salary">
+
+        <button onclick="addEmployee()">
+            Add Employee
+        </button>
+    </div>
+
+    <table>
+        <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Department</th>
+            <th>Salary</th>
+            <th>Actions</th>
+        </tr>
+        </thead>
+
+        <tbody id="employeeTableBody"></tbody>
+    </table>
+
+    <button onclick="logout()">
+        Logout
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
